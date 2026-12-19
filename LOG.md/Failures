@@ -1,2 +1,6 @@
 1. I had to re-add my database, Archive.script more than 10 times
-2.
+2.I had to redo my prediction funtion because I called it for the wrong thing
+3. I had to redo inputs because I didnt call gr.Number()
+
+Successes:
+My data base had a near 0 drop after dropping columns
